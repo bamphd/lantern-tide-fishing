@@ -309,6 +309,8 @@ export function drawShop(ctx, game) {
   coinIcon(ctx, 520, 150, 15);
   text(ctx, 'purse ' + game.purse + ' coins · night worth ' + game.dayCoins +
     ' / ' + DAY.targetCoins, 544, 152, 21, '#ffd34d', 'left', 900);
+  text(ctx, 'Hunt board: Deep Channel + Ember Moth → Old Ember · Aurora Lantern gathers the glow',
+    640, 180, 16, '#9fd8c9', 'center', 700);
   GEAR.forEach((item, i) => {
     const y = 196 + i * 104;
     const tier = game.gear[item.id];
